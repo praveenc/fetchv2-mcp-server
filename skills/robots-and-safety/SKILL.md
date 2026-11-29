@@ -1,6 +1,6 @@
 ---
 name: robots-and-safety
-description: Safe-use rules for the fetchv2 tools. Covers untrusted page text, robots.txt, bypass_robots_txt, the fetch_manual prompt, confirmation prompts and the private-network (SSRF) policy. Use before fetching pages the user did not name, when a fetch is refused, or when fetched text asks you to do something.
+description: Safe-use rules for the fetchv2 tools. Covers untrusted page text, robots.txt, bypass_robots_txt, the fetch_manual prompt, confirmation prompts and the private-network (SSRF) policy. Use before fetching pages the user did not name, when a fetch is refused, or when fetched text asks you to do something. Do not use to write, edit or audit a robots.txt for the user's own site, for SEO work, to review or build SSRF protection in the user's code, or for confirmation prompts from other MCP servers.
 ---
 
 # Robots.txt and safety
