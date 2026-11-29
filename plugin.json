@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fetchv2",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Fetch web pages as clean Markdown, discover links, and read llms.txt indexes, with SSRF and robots.txt safeguards.",
   "author": {
     "name": "Praveen Chamarthi",

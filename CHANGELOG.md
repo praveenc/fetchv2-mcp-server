@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-11-29
+
+### Added
+
+- `fetch` asks the user before it fetches a page that `robots.txt` disallows, when the MCP client supports form elicitation. Accept fetches the page. Decline or cancel returns a normal "Not fetched" result (#5).
+- `fetch_llms_txt` with `include_content=True` asks the user before it fetches more than 10 linked pages. Decline or cancel returns only the index and a `fetch_batch` hint (#5).
+- Kiro Power packaging in the Agent Plugins format: `plugin.json`, `mcp.json`, and four Agent Skills in `skills/` (`discover-and-batch`, `paginate-long-pages`, `llms-txt-index`, `robots-and-safety`) (#6).
+- Each skill description has a "Do not use" clause, so agents do not load a skill for near-miss requests (#7).
+- README flowchart of how `fetch` decides, and a "Use as a Kiro Power" section (#5, #6).
+
+### Notes
+
+- Clients without form elicitation keep the 2.1.0 behavior: the same `robots.txt` error, and `fetch_llms_txt` fetches all pages.
+- Kiro CLI in headless mode (`--no-interactive`) supports elicitation but cancels every prompt. A `robots.txt`-blocked fetch then returns "Not fetched". Use `bypass_robots_txt=true` only for a URL the user asked for.
+- The private network guard never asks the user. Only `FETCHV2_ALLOW_PRIVATE_NETWORKS` changes it.
+- Tool names, parameters, and defaults do not change.
+
 ## [2.1.0] - 2026-11-16
 
 ### Changed
