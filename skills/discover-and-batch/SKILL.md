@@ -1,6 +1,6 @@
 ---
 name: discover-and-batch
-description: Find the relevant pages on a documentation site with discover_links, then read them together with fetch_batch. Use when you need several pages from one site, such as all guides or API pages, and do not yet know their URLs.
+description: Find the relevant pages on a documentation site with discover_links, then read them together with fetch_batch. Use when you need several pages from one site, such as all guides or API pages, and do not yet know their URLs. Do not use when you already know the site has an llms.txt index (use llms-txt-index), when you already have the one URL you need (call fetch), to crawl or mirror a whole site (discover_links returns at most 100 links and fetch_batch takes at most 10 URLs), or to read local files.
 ---
 
 # Discover links, then fetch in batch

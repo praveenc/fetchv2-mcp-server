@@ -1,6 +1,6 @@
 ---
 name: paginate-long-pages
-description: Read a long page in pieces with fetch by following the start_index the server returns, instead of raising max_length. Use when a fetch result ends with a Truncated comment or when you need content beyond the first 5000 characters.
+description: Read a long page in pieces with fetch by following the start_index the server returns, instead of raising max_length. Use when a fetch result ends with a Truncated comment or when you need content beyond the first 5000 characters. Do not use for output that other tools truncate, such as shell output, file reads or search results, or for a page that fetch_batch cut short (fetch_batch has no start_index; read that page again with fetch).
 ---
 
 # Paginate long pages

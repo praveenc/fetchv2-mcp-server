@@ -1,6 +1,6 @@
 ---
 name: llms-txt-index
-description: Read a site's llms.txt documentation index with fetch_llms_txt, then fetch only the chosen links with fetch_batch. Use when a site publishes llms.txt, or when you need an overview of a project's docs before reading specific pages.
+description: Read a site's llms.txt documentation index with fetch_llms_txt, then fetch only the chosen links with fetch_batch. Use when a site publishes llms.txt, or when you need an overview of a project's docs before reading specific pages. Do not use to write or generate an llms.txt file, for a site with no known llms.txt (use discover-and-batch), or to search a doc source that the llmstxt-doc-search server already has registered (use its search_docs).
 ---
 
 # Use an llms.txt index
